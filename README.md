@@ -4,9 +4,9 @@ A platform that connects pharmacies with warehouses: ordering, distribution and 
 
 ## Parts
 
-- **Mobile app** — the pharmacy side, for browsing products and placing orders.
-- **Warehouse portal** — for warehouse teams to manage stock and fulfil orders.
-- **Admin dashboard** — for managing accounts, products and reports.
+- **Mobile app**: the pharmacy side, for browsing products and placing orders.
+- **Warehouse portal**: for warehouse teams to manage stock and fulfil orders.
+- **Admin dashboard**: for managing accounts, products and reports.
 
 ## Status
 
